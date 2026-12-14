@@ -27,11 +27,13 @@
 nav .links{display:flex;align-items:center;gap:24px}
 .paypal{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:10px 17px;background:#ffc439;border-radius:24px;color:#003087;text-decoration:none;font-weight:700;line-height:1.4;font-size:15px}
 .paypal:hover{background:#ffcf60;text-decoration:none}
-#donate{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:18px;scroll-margin-top:18px;padding:26px 38px}
-#donate p{max-width:540px;margin:10px 0 16px}
-#donate .code{display:block;flex:0 0 260px}
-#donate img{display:block;width:100%;height:auto}
-@media(max-width:760px){nav{flex-wrap:wrap;justify-content:center}nav .links{gap:14px;justify-content:center;flex-wrap:wrap}nav a,nav .paypal{font-size:14px}#donate{flex-direction:column;text-align:center;padding:22px 15px;gap:12px}#donate .code{flex:auto;width:min(100%,280px)}}
+#donate{display:flex;align-items:center;justify-content:center;gap:16px;width:fit-content;max-width:100%;margin:14px auto 4px;scroll-margin-top:14px;padding:7px 14px 7px 20px;border-radius:12px}
+#donate h2{font-size:17px;letter-spacing:0;margin:0 0 8px;text-align:center}
+#donate .paypal{font-size:13px;padding:7px 14px}
+#donate .code{display:block;flex:0 1 114px;min-width:0}
+#donate img{display:block;width:114px;max-width:100%;height:auto;border-radius:6px}
+@media(max-width:760px){nav{flex-wrap:wrap;justify-content:center}nav .links{gap:14px;justify-content:center;flex-wrap:wrap}nav a,nav .paypal{font-size:14px}}
+@media(max-width:360px){#donate{gap:6px;padding:6px}#donate h2{font-size:15px}#donate .paypal{font-size:12px;padding:7px 9px}}
 @media(max-width:550px){nav b{width:100%;justify-content:center}}
 @media(max-width:355px){nav .links{gap:8px}nav .links a{font-size:12px}nav .paypal{padding:9px 10px}}
 </style></head>
@@ -48,7 +50,7 @@ nav .links{display:flex;align-items:center;gap:24px}
 <div><h3>3. Switch characters</h3><p>Turn on Num Lock. Press a number or click a name to switch. NumPad 0 cycles through occupied slots. Green marks the selected character.</p></div>
 </div><details><summary>Reorder characters and adjust the window</summary><p>Drag a name onto another character to swap keys, or onto an empty slot to move it. If a game closes, the others stay in place. The next game fills the first open slot.</p><p>Right-click to reset the launch order or change opacity. Drag an edge or corner to resize the window. Each edition saves its settings separately.</p></details></section><section class="guide" id="donate" aria-labelledby="donate-title">
 <div><h2 id="donate-title">Support XI Switch</h2>
-<p>XI Switch is free to use. If it makes switching characters easier, you can send a tip through PayPal. Scan the QR code or use the button below.</p>
+
 <a href="https://www.paypal.com/qrcodes/p2pqrc/MBCTAFGTAR98Q" class="paypal" target="_blank" rel="noopener noreferrer">Donate with PayPal ↗</a></div>
 <a class="code" href="https://www.paypal.com/qrcodes/p2pqrc/MBCTAFGTAR98Q" target="_blank" rel="noopener noreferrer"><img src="paypal-qr.jpg" width="1320" height="1081" alt="Scan this QR code or click to support XI Switch on PayPal"></a>
 </section>
