@@ -1,35 +1,18 @@
 # XI Switch
 
-Switch between 3, 6, or 9 Final Fantasy XI windows with NumPad shortcuts and a resizable character grid for Windows.
+Switch between Final Fantasy XI windows with a click or a NumPad key.
 
-## Choose your edition
+**[Download XI Switch v1.2 for Windows x64](https://github.com/druiz128/XI-Switch/releases/download/v1.2/XI-Switch-v1.2.zip)**
 
-Click a preview or its download link to get the matching ZIP. These previews use sample names. Green marks the selected character.
+![XI Switch layout previews](preview.png)
 
-### 3 characters
+## Setup and controls
 
-[![XI Switch with one row of three characters](xi-switch-3.png)](https://github.com/druiz128/XI-Switch/releases/download/v1.1/XI-Switch-3-v1.1.zip)
+1. Install the [.NET 8 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) if needed. Close any previous copy of XI Switch and extract the entire ZIP.
+2. Open your games in Windower and run XISwitch.exe with the same privileges. You can leave running games open.
+3. Right-click to choose **3, 6, or 9 characters**. Drag names to swap slots, then right-click and enable **Lock character slots**. The app remembers both settings.
+4. Turn on Num Lock. Click a name or use its NumPad number. NumPad 0 cycles through occupied visible slots.
 
-[Download the 3-character edition](https://github.com/druiz128/XI-Switch/releases/download/v1.1/XI-Switch-3-v1.1.zip) · NumPad 1–3
+Unlock slots to rearrange characters or reset to launch order. Right-click to adjust opacity or drag a window edge to resize.
 
-### 6 characters
-
-[![XI Switch with two rows of three characters](xi-switch-6.png)](https://github.com/druiz128/XI-Switch/releases/download/v1.1/XI-Switch-6-v1.1.zip)
-
-[Download the 6-character edition](https://github.com/druiz128/XI-Switch/releases/download/v1.1/XI-Switch-6-v1.1.zip) · NumPad 1–6
-
-### 9 characters
-
-[![XI Switch with three rows of three characters](xi-switch-9.png)](https://github.com/druiz128/XI-Switch/releases/download/v1.1/XI-Switch-9-v1.1.zip)
-
-[Download the 9-character edition](https://github.com/druiz128/XI-Switch/releases/download/v1.1/XI-Switch-9-v1.1.zip) · NumPad 1–9
-
-## Getting started
-
-1. Install the .NET 8 Desktop Runtime for Windows x64 if needed.
-2. Extract the entire ZIP. Start your Windower characters, then run the included EXE with the same privileges as Windower. Use one edition at a time.
-3. Turn Num Lock on. Click a character or press its number to switch. NumPad 0 cycles through occupied slots.
-
-Drag a name onto another character to swap keys. If a game closes, the others keep their slots. The next game fills the first open slot.
-
-Right-click to adjust opacity or reset launch order. Drag a window edge to resize. Each edition saves its own settings.
+[Visit the XI Switch website](https://druiz128.github.io/XI-Switch/) | [Support development](https://druiz128.github.io/XI-Switch/#donate)
